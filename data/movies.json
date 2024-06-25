@@ -1,0 +1,36 @@
+[{
+    "id": 1,
+    "title": "Unfaithfully Yours",
+    "synopsis": "Postinfectious acute necrotizing hemorrhagic encephalopathy",
+    "genre": "Romance",
+    "createdAt": "2023-06-26",
+    "updatedAt": "2023-06-26"
+  }, {
+    "id": 2,
+    "title": "Day Is Done",
+    "synopsis": "Elevated carcinoembryonic antigen [CEA]",
+    "genre": "Documentary",
+    "createdAt": "2023-06-26",
+    "updatedAt": "2023-06-26"
+  }, {
+    "id": 3,
+    "title": "Life and Times of Judge Roy Bean, The",
+    "synopsis": "Adverse effect of unspecified narcotics, initial encounter",
+    "genre": "Western",
+    "createdAt": "2023-06-26",
+    "updatedAt": "2023-06-26"
+  }, {
+    "id": 4,
+    "title": "Scorchers",
+    "synopsis": "Open bite of low back and pelv w/o penet retroperiton, init",
+    "genre": "Drama",
+    "createdAt": "2023-06-26",
+    "updatedAt": "2023-06-26"
+  }, {
+    "id": 5,
+    "title": "Nice Guys Sleep Alone",
+    "synopsis": "Strain of muscle, fascia and tendon of pelvis, sequela",
+    "genre": "Romance",
+    "createdAt": "2023-06-26",
+    "updatedAt": "2023-06-26"
+  }]

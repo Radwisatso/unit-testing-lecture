@@ -1,0 +1,42 @@
+Notes:
+- E2E testing example: cypress.io
+- UAT (User Acceptance Testing): Melakukan survey kepada users apakah aplikasi kita sudah berjalan dengan baik
+
+To do list:
+- [] Testing POST /movies
+- [] failure testing for POST /movies
+- [] testing for GET /movies
+- [] seeding data and clean up
+- [] testing while running an app
+- [] authentication testing
+
+Global Method:
+- describe
+- test
+- test.only
+- test.skip
+
+Expect Matcher
+- toBe
+- toHaveLength
+- toHaveProperty
+- toEqual
+- toBeInstanceOf
+
+Lifecycle Hooks
+- beforeAll
+- afterAll
+- beforeEach
+- afterEach
+
+Worth to read:
+- expect.stringMatching
+- expect.objectContaining(object)
+- expect.arrayContaining(array)
+
+Need to remember:
+- config for test
+- always use [--env test] on sequelize-cli
+- body request from testing its from JSON by default
+- using --verbose on npm test for simplify readibility
+- when we clean up database, dont forget to add options { truncate: true, cascade: true, restartIdentity: true }
