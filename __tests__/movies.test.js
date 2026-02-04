@@ -35,17 +35,17 @@ describe("POST /movie", () => {
         let response = await request(app).post('/movie').send(data)
         // console.log(response.body, 'ini body')
         expect(response.status).toBe(201)
-        expect(response.body).toHaveProperty('title', 'Unfaithfully Yours')
-        expect(response.body).toHaveProperty('synopsis', 'Postinfectious acute necrotizing hemorrhagic encephalopathy')
-        expect(response.body).toHaveProperty('genre', 'Romance')
-        // expect(response.body).toEqual(expect.objectContaining({
-        //     "id": expect.any(Number),
-        //     "title": 'Unfaithfully Yours',
-        //     "synopsis": "Postinfectious acute necrotizing hemorrhagic encephalopathy",
-        //     "genre": "Romance",
-        //     "createdAt": expect.any(String),
-        //     "updatedAt": expect.any(String)
-        // }))
+        // expect(response.body).toHaveProperty('title', 'Unfaithfully Yours')
+        // expect(response.body).toHaveProperty('synopsis', 'Postinfectious acute necrotizing hemorrhagic encephalopathy')
+        // expect(response.body).toHaveProperty('genre', 'Romance')
+        expect(response.body).toEqual(expect.objectContaining({
+            "id": expect.any(Number),
+            "title": 'Unfaithfully Yours',
+            "synopsis": "Postinfectious acute necrotizing hemorrhagic encephalopathy",
+            "genre": "Romance",
+            "createdAt": expect.any(String),
+            "updatedAt": expect.any(String)
+        }))
     })
 
     test('status 400 if title not included', async () => {
